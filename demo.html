@@ -1,0 +1,7 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>⚡ 五大项目演示</title><style>body{margin:0;font-family:system-ui;background:#0f172a;color:#e2e8f0;padding:24px}h1{text-align:center}.card{max-width:800px;margin:16px auto;background:rgba(255,255,255,.06);border-radius:16px;padding:20px}a{color:#facc15}</style></head><body><h1>⚡ 五大热门项目演示</h1>
+<div class="card"><h2>1. awesome 清单</h2><p>好东西总入口：<a href="https://github.com/xiaochijia/awesome">打开我的 awesome</a></p></div>
+<div class="card"><h2>2. public-apis 免费接口</h2><p id="w">正在调用免费天气接口查台北天气...</p></div>
+<div class="card"><h2>3. freeCodeCamp 学编程</h2><p>免费课程：<a href="https://www.freecodecamp.org">开始学习</a></p></div>
+<div class="card"><h2>4. build-your-own-x 自己造</h2><p>造软件教程：<a href="https://github.com/xiaochijia/build-your-own-x">打开教程</a></p></div>
+<div class="card"><h2>5. free-programming-books 免费书</h2><p>书库：<a href="https://github.com/xiaochijia/free-programming-books">打开书库</a></p></div>
+<script>fetch('https://api.open-meteo.com/v1/forecast?latitude=25.03&longitude=121.56&current_weather=true').then(r=>r.json()).then(d=>{document.getElementById('w').textContent='台北现在 '+d.current_weather.temperature+'°C，风速 '+d.current_weather.windspeed+' km/h（免费接口实时数据）'}).catch(()=>document.getElementById('w').textContent='接口调用失败')</script></body></html>
